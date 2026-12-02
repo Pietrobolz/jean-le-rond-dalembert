@@ -7,8 +7,8 @@
   <meta name="description" content="Percorso interattivo per conoscere Jean le Rond d’Alembert: biografia, opere, idee, influenza e quiz.">
   <title>Jean le Rond d’Alembert | I Lumi in rete</title>
   <link rel="icon" href="assets/dalembert.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=2">
-  <script src="js/chatbot.js?v=2" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <script src="js/chatbot.js?v=6" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -28,6 +28,7 @@
     <a href="#dialogo">Dialogo</a>
     <a href="#quiz">Quiz</a>
     <a href="#fonti">Fonti</a>
+    <button class="dsa-mode-toggle" id="dsa-mode-toggle" type="button" aria-controls="dsa-mode" aria-pressed="false">Modalità DSA</button>
   </nav>
 
   <main class="app" id="inizio">
@@ -46,6 +47,149 @@
         <img src="assets/dalembert.svg" alt="Illustrazione originale di un filosofo del Settecento, non un ritratto storico">
         <figcaption>Un ritratto immaginario ispirato all’iconografia del XVIII secolo.</figcaption>
       </figure>
+    </section>
+
+    <section class="content-section dsa-section" id="dsa-mode" aria-labelledby="dsa-title" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">Percorso semplificato</p>
+        <h2 id="dsa-title">Ripassa con <em>schemi visivi</em></h2>
+        <p>Idee brevi, ordinate e a colori. Premi “Leggi e spiega” per ascoltare uno schema alla volta.</p>
+        <p class="dsa-note">Questa modalità è un supporto al ripasso e non sostituisce gli strumenti compensativi o le indicazioni personalizzate.</p>
+      </div>
+
+      <div class="dsa-grid">
+        <article class="dsa-card dsa-card-life">
+          <h3>1. La vita</h3>
+          <ol class="dsa-flow">
+            <li><strong>1717:</strong> nasce a Parigi.</li>
+            <li>Studia diritto e medicina, poi si dedica alla matematica.</li>
+            <li><strong>1741:</strong> entra nell’Accademia delle scienze.</li>
+            <li><strong>1783:</strong> muore a Parigi.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> la sua formazione cambia direzione: dagli studi giuridici e medici passa alla matematica e alla ricerca scientifica.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: la vita">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-works">
+          <h3>2. Le opere principali</h3>
+          <ol class="dsa-flow">
+            <li><strong>1743 · <i>Traité de dynamique</i>:</strong> studia il movimento e la meccanica.</li>
+            <li><strong>1751 · <i>Discours préliminaire</i>:</strong> presenta e organizza i saperi dell’<i>Encyclopédie</i>.</li>
+            <li><strong>1759 · <i>Essai sur les éléments de philosophie</i>:</strong> riflette su scienza e conoscenza.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> le opere mostrano tre interessi collegati: capire il moto, mettere in ordine le conoscenze e riflettere su come impariamo.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: le opere principali">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-encyclopedia">
+          <h3>3. Il progetto dell’<i>Encyclopédie</i></h3>
+          <ol class="dsa-flow">
+            <li><strong>D’Alembert e Diderot:</strong> dirigono il progetto.</li>
+            <li>Raccolgono conoscenze, arti e mestieri.</li>
+            <li>Organizzano i saperi e li mettono in relazione.</li>
+            <li><strong>1759:</strong> d’Alembert lascia il progetto; Diderot continua.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> l’enciclopedia non è solo una lista: aiuta a trovare le informazioni e a capire i legami tra argomenti diversi. Il progetto incontra anche censura e controversie.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: l’Encyclopédie">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-ideas">
+          <h3>4. Le idee in breve</h3>
+          <ol class="dsa-flow">
+            <li><strong>Ragione:</strong> collegare le idee con ordine.</li>
+            <li><strong>Scienza:</strong> usare osservazioni e matematica per studiare la natura.</li>
+            <li><strong>Conoscenza:</strong> organizzare ciò che sappiamo, riconoscendo che non possiamo sapere tutto.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> per d’Alembert ragionare significa cercare relazioni e metodi; la scienza è potente, ma ha limiti e non risponde a ogni domanda.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: le idee">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-legacy">
+          <h3>5. L’eredità</h3>
+          <ol class="dsa-flow">
+            <li>Contribuisce alla meccanica matematica.</li>
+            <li>Aiuta a diffondere e organizzare il sapere.</li>
+            <li>È una figura dell’Illuminismo, dentro un movimento più ampio.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> ricordiamo d’Alembert per il lavoro scientifico e culturale. Le idee moderne su diritti e democrazia dipendono da molti autori e processi storici, non da una sola persona.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: l’eredità">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-principle">
+          <h3>6. Il principio di d’Alembert</h3>
+          <ol class="dsa-flow">
+            <li>Si parte da un problema di movimento.</li>
+            <li>Si considerano le forze e l’inerzia.</li>
+            <li>Il calcolo permette di trattare il problema come un equilibrio.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> il principio è un metodo per fare i calcoli della meccanica. Aiuta a studiare il movimento, ma non spiega ogni dettaglio della realtà.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: il principio di d’Alembert">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-tree">
+          <h3>7. L’albero dei saperi</h3>
+          <ol class="dsa-flow">
+            <li><strong>Memoria:</strong> storia.</li>
+            <li><strong>Ragione:</strong> filosofia e scienze.</li>
+            <li><strong>Immaginazione:</strong> poesia e arti.</li>
+            <li>La mappa compare nel <i>Discours préliminaire</i> del 1751.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> d’Alembert divide i saperi in grandi gruppi per aiutare il lettore a orientarsi. È una mappa del suo tempo, non una regola valida per sempre.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: l’albero dei saperi">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-terms">
+          <h3>8. Quattro parole importanti</h3>
+          <ol class="dsa-flow">
+            <li><strong>Illuminismo:</strong> movimento culturale che valorizza studio e discussione.</li>
+            <li><strong>Meccanica:</strong> studio del movimento e delle forze.</li>
+            <li><strong>Enciclopedia:</strong> opera che raccoglie e collega conoscenze.</li>
+            <li><strong>Censura:</strong> controllo che può limitare la pubblicazione delle idee.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> queste parole aiutano a capire il lavoro di d’Alembert e il periodo in cui visse.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: quattro parole importanti">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-timeline">
+          <h3>9. L’<i>Encyclopédie</i> e le difficoltà</h3>
+          <ol class="dsa-flow">
+            <li><strong>1751:</strong> esce il <i>Discours préliminaire</i>.</li>
+            <li><strong>1757:</strong> la voce “Genève” provoca una discussione.</li>
+            <li><strong>1759:</strong> d’Alembert lascia il progetto in un periodo di censura.</li>
+            <li>Diderot continua a lavorare all’opera.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> il progetto incontra discussioni e controlli. D’Alembert si allontana, ma l’<i>Encyclopédie</i> non si ferma.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: le difficoltà dell’Encyclopédie">Leggi e spiega</button>
+        </article>
+
+        <article class="dsa-card dsa-card-check">
+          <h3>10. Come controllare una risposta</h3>
+          <ol class="dsa-flow">
+            <li>Chiediti: chi lo dice?</li>
+            <li>Cerca una fonte affidabile.</li>
+            <li>Controlla date e parole nel testo originale.</li>
+            <li>Distingui una spiegazione da una citazione esatta.</li>
+          </ol>
+          <p class="dsa-explanation"><strong>In parole semplici:</strong> anche una risposta scritta bene può essere sbagliata. Se trovi le parole in una fonte, puoi verificare se sono davvero una citazione.</p>
+          <button class="button button-primary dsa-read-button" type="button" data-read-schema aria-label="Leggi e spiega lo schema: come controllare una risposta">Leggi e spiega</button>
+        </article>
+      </div>
+
+      <div class="dsa-chat-prompt">
+        <div>
+          <h3>Hai una domanda?</h3>
+          <p>Chiedi a d’Alembert con parole tue. Le risposte sono brevi, semplici e lette ad alta voce; puoi interrompere la lettura.</p>
+        </div>
+        <a class="button button-primary" href="#dialogo">Apri la chat semplificata</a>
+      </div>
+
+      <div class="dsa-controls">
+        <p class="dsa-speech-status" id="dsa-speech-status" role="status" aria-live="polite">Premi il pulsante di uno schema per ascoltarlo.</p>
+        <div>
+          <button class="button button-quiet" id="dsa-stop-reading" type="button" disabled>Interrompi lettura</button>
+          <button class="button button-primary" id="dsa-exit" type="button">Torna al percorso completo</button>
+        </div>
+      </div>
     </section>
 
     <section class="learning-path" aria-label="Il percorso di apprendimento">
@@ -228,7 +372,8 @@
       <div class="section-heading">
         <p class="eyebrow">06 · Avatar e dialogo simulato</p>
         <h2 id="dialogue-title">Chiedi a <em>d’Alembert</em></h2>
-        <p>Prova le domande suggerite o scrivine una. Le risposte verificate sono sempre disponibili; facoltativamente puoi attivare un modello IA locale, che genera testo sul tuo dispositivo e può sbagliare. Nessuna risposta è una citazione autentica.</p>
+        <p class="dialogue-description">Prova le domande suggerite o scrivine una. Le risposte verificate sono sempre disponibili; facoltativamente puoi attivare un modello IA locale, configurato per rispondere solo su d’Alembert ma non infallibile. Genera testo sul tuo dispositivo. Nessuna risposta è una citazione autentica.</p>
+        <p class="dsa-chat-intro">Una domanda alla volta: usa parole semplici o chiedimi un esempio. Dopo l’invio leggerò la risposta ad alta voce; puoi interromperla. Puoi attivare l’IA sul dispositivo, ma funziona anche la chat con risposte verificate.</p>
       </div>
 
       <div class="dialogue">
@@ -248,7 +393,7 @@
             <h3>Jean le Rond<br>d’Alembert</h3>
             <p class="portrait-description">Matematico, filosofo e co-curatore dell’<i>Encyclopédie</i>.</p>
             <div class="topics" aria-label="Temi di conversazione">
-              <span>Scienza</span><span>Ragione</span><span>Enciclopedia</span>
+              <span>Vita</span><span>Opere</span><span>Pensiero</span>
             </div>
             <p class="portrait-credit">Illustrazione originale ispirata alla ritrattistica settecentesca; non è un ritratto storico.</p>
           </div>
@@ -271,15 +416,22 @@
               <img class="message-avatar" src="assets/dalembert.svg" alt="" aria-hidden="true">
               <div class="message-bubble">
                 <p class="message-author">D’Alembert <span>· simulazione</span></p>
-                <p class="message-text">Buongiorno. Possiamo discutere di scienza, ragione e sapere. Da quale questione desideri cominciare?</p>
+                <p class="message-text">Buongiorno. Sono una simulazione didattica: chiedimi della mia vita, delle mie opere o delle mie idee.</p>
               </div>
               <nav class="message-followups" aria-label="Domande per iniziare">
                 <span>Puoi chiedermi</span>
-                <button class="suggestion" type="button">A cosa serve l’Enciclopedia?</button>
-                <button class="suggestion" type="button">Spiegami il principio di d’Alembert</button>
-                <button class="suggestion" type="button">Come verificare una notizia?</button>
+                <button class="suggestion" type="button">Perché curasti l’Encyclopédie?</button>
+                <button class="suggestion" type="button">Come spiegheresti il principio di d’Alembert?</button>
+                <button class="suggestion" type="button">Quali opere scrivesti?</button>
+                <button class="suggestion" type="button">Quando nascesti?</button>
+                <button class="suggestion" type="button">Perché scrivesti il Discours préliminaire?</button>
               </nav>
             </article>
+          </div>
+
+          <div class="dsa-chat-voice-controls">
+            <p class="dsa-chat-speech-status" id="dsa-chat-speech-status" role="status" aria-live="polite">Le risposte della chat saranno lette ad alta voce.</p>
+            <button class="button button-quiet" id="dsa-chat-stop-reading" type="button" disabled>Interrompi lettura</button>
           </div>
 
           <div class="chat-tools">
@@ -295,7 +447,7 @@
             <p class="typing-status" id="typing-status" role="status" aria-live="polite"></p>
             <div class="local-ai-controls">
               <button class="local-ai-button" id="local-ai-toggle" type="button" aria-pressed="false">Avvia IA locale</button>
-              <p class="local-ai-status" id="local-ai-status" role="status" aria-live="polite">Opzionale: il primo avvio scarica il modello (centinaia di MB). Richiede WebGPU; non usa API key.</p>
+              <p class="local-ai-status" id="local-ai-status" role="status" aria-live="polite">Opzionale: risponde solo su d’Alembert. Il primo avvio scarica il modello (centinaia di MB). Richiede WebGPU; non usa API key.</p>
             </div>
           </div>
         </section>
@@ -383,7 +535,7 @@
 
     <footer class="page-footer">
       <p><strong>Nota sul dialogo:</strong> il chatbot offre risposte predefinite curate e una modalità IA locale facoltativa. Entrambe sono simulazioni didattiche, non sostituiscono le fonti e non sono citazioni autentiche dell’autore.</p>
-      <a href="#inizio">Torna all’inizio ↑</a>
+      <span><a href="privacy.html">Privacy e cookie</a> · <a href="#inizio">Torna all’inizio ↑</a></span>
     </footer>
   </main>
 </body>
